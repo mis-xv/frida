@@ -537,7 +537,7 @@ function showSlides(n) {
 
 
 function confirmaciones() {
-    window.open("https://docs.google.com/spreadsheets/d/1GshxWe-zJePI11hNd1cNwyfKfRR20RLwr9VQqn7YAPY/edit?usp=drive_link");        
+    window.open("https://docs.google.com/spreadsheets/d/1jymx0pdjZMZjf9Ng_VkHu0eTtawQcaQfafm67dJXca8/edit?usp=drive_link");        
 }
 function personas1() {
     window.open("pases/inicio1.html", "_self");        
